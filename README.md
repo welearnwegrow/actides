@@ -2,7 +2,7 @@
 
 An interactive scrollytelling explainer on why the sea at St Donat's, on the Bristol Channel, rises and falls by up to 10 metres twice a day.
 
-Created and produced by [Jaya Ramchandani](https://welearnwegrow.bio/) in collaboration with Claude Design.
+Created and produced by [Jaya Ramchandani](https://welearnwegrow.github.io/about/) in collaboration with Claude Design.
 
 ![The Tides of Atlantic College](icons/og-image.jpg)
 
@@ -92,7 +92,7 @@ The model leaves out the Moon's elliptical orbit, the daily inequality, weather 
 
 ## Credits
 
-- **Concept, writing and photography:** [Jaya Ramchandani](https://welearnwegrow.bio/)
+- **Concept, writing and photography:** [Jaya Ramchandani](https://welearnwegrow.github.io/about/)
 - **Design and build:** in collaboration with Claude Design
 - **Tide data:** fitted to published predictions for Llantwit Major and Nash Point
 - **Libraries:** [Rough.js](https://roughjs.com/) for the hand-drawn diagrams; Playfair Display, Inter and Caveat from Google Fonts
